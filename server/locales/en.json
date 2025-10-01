@@ -1,0 +1,275 @@
+{
+  "app": {
+    "name": "Employee Dashboard",
+    "description": "A comprehensive employee management system",
+    "version": "1.0.0"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search...",
+    "loading": "Loading...",
+    "error": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "minLength": "Must be at least {{min}} characters",
+      "maxLength": "Must be at most {{max}} characters"
+    },
+    "success": {
+      "saved": "Changes saved successfully",
+      "deleted": "Item deleted successfully"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "email": "Email Address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up"
+    },
+    "register": {
+      "title": "Create Account",
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Create Account",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in"
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "email": "Email Address",
+      "submit": "Send Reset Link",
+      "backToLogin": "Back to login"
+    },
+    "resetPassword": {
+      "title": "Set New Password",
+      "password": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "submit": "Update Password"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {{name}}!",
+    "stats": {
+      "totalEmployees": "Total Employees",
+      "presentToday": "Present Today",
+      "onLeave": "On Leave",
+      "departments": "Departments"
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "checkIn": "{{name}} checked in at {{time}}",
+      "checkOut": "{{name}} checked out at {{time}}",
+      "leaveRequest": "{{name}} requested leave",
+      "leaveApproved": "Leave request for {{name}} was approved",
+      "profileUpdate": "{{name}} updated their profile"
+    }
+  },
+  "employees": {
+    "title": "Employees",
+    "add": "Add Employee",
+    "edit": "Edit Employee",
+    "list": {
+      "name": "Name",
+      "email": "Email",
+      "department": "Department",
+      "position": "Position",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "onLeave": "On Leave"
+    },
+    "form": {
+      "personalInfo": "Personal Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "contactInfo": "Contact Information",
+      "phone": "Phone Number",
+      "address": "Address",
+      "employmentInfo": "Employment Information",
+      "employeeId": "Employee ID",
+      "department": "Department",
+      "position": "Position",
+      "hireDate": "Hire Date",
+      "salary": "Salary",
+      "emergencyContact": "Emergency Contact",
+      "emergencyName": "Contact Name",
+      "emergencyRelation": "Relationship",
+      "emergencyPhone": "Contact Phone"
+    }
+  },
+  "attendance": {
+    "title": "Attendance",
+    "checkIn": "Check In",
+    "checkOut": "Check Out",
+    "status": {
+      "present": "Present",
+      "absent": "Absent",
+      "late": "Late",
+      "halfDay": "Half Day",
+      "onLeave": "On Leave"
+    },
+    "filters": {
+      "dateRange": "Date Range",
+      "department": "Department",
+      "status": "Status",
+      "apply": "Apply Filters",
+      "reset": "Reset"
+    },
+    "export": "Export to Excel"
+  },
+  "leaves": {
+    "title": "Leave Management",
+    "apply": "Apply for Leave",
+    "myLeaves": "My Leaves",
+    "teamLeaves": "Team Leaves",
+    "types": {
+      "annual": "Annual Leave",
+      "sick": "Sick Leave",
+      "maternity": "Maternity Leave",
+      "paternity": "Paternity Leave",
+      "unpaid": "Unpaid Leave",
+      "other": "Other"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "form": {
+      "leaveType": "Leave Type",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "reason": "Reason",
+      "notes": "Additional Notes",
+      "submit": "Submit Request"
+    }
+  },
+  "departments": {
+    "title": "Departments",
+    "add": "Add Department",
+    "edit": "Edit Department",
+    "name": "Department Name",
+    "manager": "Manager",
+    "description": "Description",
+    "employeeCount": "{{count}} employees"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "account": "Account",
+    "security": "Security",
+    "notifications": "Notifications",
+    "preferences": "Preferences",
+    "language": "Language",
+    "theme": "Theme",
+    "saveChanges": "Save Changes"
+  },
+  "errors": {
+    "404": {
+      "title": "Page Not Found",
+      "message": "The page you are looking for doesn't exist or has been moved.",
+      "action": "Go to Dashboard"
+    },
+    "403": {
+      "title": "Access Denied",
+      "message": "You don't have permission to access this page.",
+      "action": "Back to Safety"
+    },
+    "500": {
+      "title": "Server Error",
+      "message": "Something went wrong on our end. Please try again later.",
+      "action": "Refresh Page"
+    },
+    "offline": {
+      "title": "You're Offline",
+      "message": "Please check your internet connection and try again.",
+      "action": "Retry"
+    }
+  },
+  "validation": {
+    "required": "{{field}} is required",
+    "email": "Please enter a valid email address",
+    "minLength": "{{field}} must be at least {{min}} characters",
+    "maxLength": "{{field}} must be at most {{max}} characters",
+    "passwordMismatch": "Passwords do not match",
+    "invalidDate": "Please enter a valid date",
+    "invalidNumber": "Please enter a valid number"
+  },
+  "date": {
+    "format": "MM/DD/YYYY",
+    "timeFormat": "h:mm A",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow",
+    "thisWeek": "This Week",
+    "lastWeek": "Last Week",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "custom": "Custom Range"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+    "showing": "Showing",
+    "to": "to",
+    "ofTotal": "of {{total}} items",
+    "itemsPerPage": "Items per page"
+  },
+  "confirmation": {
+    "delete": {
+      "title": "Confirm Deletion",
+      "message": "Are you sure you want to delete this item? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "logout": {
+      "title": "Logout",
+      "message": "Are you sure you want to logout?",
+      "confirm": "Logout",
+      "cancel": "Cancel"
+    },
+    "discardChanges": {
+      "title": "Discard Changes",
+      "message": "You have unsaved changes. Are you sure you want to leave this page?",
+      "confirm": "Discard",
+      "cancel": "Cancel"
+    }
+  },
+  "notifications": {
+    "success": "Success!",
+    "error": "Error!",
+    "warning": "Warning!",
+    "info": "Info",
+    "dismiss": "Dismiss"
+  },
+  "user": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "help": "Help & Support",
+    "darkMode": "Dark Mode",
+    "language": "Language"
+  }
+}

@@ -1,0 +1,71 @@
+doctype html
+html
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1.0')
+    title Welcome to Employee Dashboard
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .header {
+        text-align: center;
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+        margin-bottom: 30px;
+      }
+      .logo {
+        max-width: 200px;
+        height: auto;
+      }
+      .content {
+        padding: 20px 0;
+      }
+      .button {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #4CAF50;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        margin: 20px 0;
+      }
+      .footer {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+        text-align: center;
+        font-size: 12px;
+        color: #777;
+      }
+  body
+    .header
+      img.logo(src='https://your-logo-url.png' alt='Company Logo')
+      h1 Welcome to Employee Dashboard
+    
+    .content
+      p Hello #{name},
+      p Your account has been created successfully. Here are your login details:
+      p
+        strong Email: 
+        | #{email}
+      p
+        strong Password: 
+        | #{password}
+      p Please change your password after logging in for the first time.
+      
+      a.button(href=loginUrl) Login to Your Account
+      
+      p If you have any questions, please contact the HR department.
+      
+      p Best regards,\n      br
+      | The HR Team
+    
+    .footer
+      p © #{year} Employee Dashboard. All rights reserved.
+      p This is an automated message, please do not reply to this email.
